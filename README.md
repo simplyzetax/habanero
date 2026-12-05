@@ -34,6 +34,7 @@ The master branch is the default branch and contains the latest version of the h
 - [version-43.00](https://github.com/simplyzetax/habanero/tree/version-43.00)
 - [version-43.10](https://github.com/simplyzetax/habanero/tree/version-43.10)
 - [version-43.11](https://github.com/simplyzetax/habanero/tree/version-43.11)
+- [version-44.00](https://github.com/simplyzetax/habanero/tree/version-44.00)
 
 ## Features
 
